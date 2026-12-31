@@ -1,25 +1,26 @@
-#  Bonjour, je suis SEOZOUMON ! 
+# Seozoumon SOME
 
-**Élève Ingénieur Automobile et Solutions Digitales et passioné de la Cybersécurité Automobile & Systèmes Embarqués**
+**Cybersécurité automobile et systèmes embarqués · ENSA Berrechid · Promotion 2028**
 
-Passionné par le *Software-Defined Vehicle (SDV)*, je me spécialise dans la sécurisation des réseaux de bord et le développement de systèmes embarqués critiques. Mon objectif : anticiper et contrer les vulnérabilités de la mobilité connectée de demain.
+Je recherche un **stage PFA de 2 à 3 mois dès le 15 juin 2027** au Maroc, en France, au Canada ou à distance. Je m’intéresse à la détection d’anomalies CAN et à la validation des calculateurs.
 
-##  Ma Stack Technique
-* **Cybersécurité Auto :** Car Hacking, Analyse réseau CAN/LIN, Reverse Engineering, SocketCAN, `can-utils`
-* **Systèmes Embarqués :** Microcontrôleurs STM32 (Bare-metal), Capteurs, UART/SPI/I2C, Datalogging
-* **Langages & Environnement :** C/C++, Python, Bash, Linux (Kali)
+[LinkedIn](https://www.linkedin.com/in/seozoumon-some/) · [Auto Sec Academy](https://github.com/SEOZOUMON/auto-sec-academy)
 
-##  Projets Phares
+## Projets
 
-###  Cybersécurité Automobile (Software)
-*  **[Automotive CAN Bus Controller (Python & SocketCAN)](https://github.com/gcglucky/ICSim-CAN-Controller)** 
-  *Développement d'un script Python multithreadé pour l'injection automatisée de trames sur un réseau de bord virtuel (gestion du bruit, maintien d'état).*
-*  **[CAN Bus Replay Attack & Reverse Engineering](https://github.com/gcglucky/CAN-Bus-Replay-Attack)** 
-  *Interception, analyse (sniffing) et rejeu de trames CAN via les outils Linux pour manipuler un tableau de bord simulé.*
+| Projet | Travail réalisé |
+| --- | --- |
+| [Détection d’anomalies CAN](https://github.com/gcglucky/simplified-can-ids-llm) | Analyse des intervalles entre trames en Python sur un flux simulé de 1 000 trames. |
+| [Acquisition sur STM32](https://github.com/gcglucky/STM32-Diagnostic-System-Simulator) | Acquisition et enregistrement de données de capteurs sur un prototype automobile en C++. |
+| [Tableau de bord virtuel](https://github.com/gcglucky/ICSim-CAN-Controller) | Pilotage d’un tableau de bord simulé avec Python et SocketCAN. |
+| [Résilience d’un bus CAN virtuel](https://github.com/gcglucky/CAN-Bus-Replay-Attack) | Observation du comportement d’un tableau de bord lors d’essais de rejeu en simulation. |
 
-###  Systèmes Embarqués (Hardware)
-*  **[STM32 Automotive Telemetry & Datalogging](https://github.com/gcglucky/STM32-Diagnostic-System-Simulator)** 
-  *Conception en C++ d'un système d'acquisition de données multi-capteurs (GPS, RTC, Ultrason, SD) monté sur un prototype automobile.*
+## Expérience
 
-##  Me Contacter
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mon_Profil-blue?logo=linkedin)](linkedin.com/in/seozoumon-some-ingénieur4-0-automobile-vs-mobilité)
+Chez 4D4SAP, j’ai appliqué la méthode TARA à un robot multi-calculateurs et rédigé 74 exigences de sécurité. Chez ITAOUA Motors, j’ai participé à 12 diagnostics sur des véhicules électriques.
+
+**Outils et méthodes** · C/C++, Python, Bash, Linux, STM32, UART, SPI, I²C, SocketCAN, can-utils, Wireshark, STRIDE et ISO/SAE 21434.
+
+## English
+
+I study automotive engineering and digital solutions at ENSA Berrechid in Morocco. My projects explore CAN anomaly detection in simulation and sensor data acquisition on STM32 hardware. I’m looking for a **2–3 month internship starting June 15, 2027** in Morocco, France, Canada or remotely. I’m also interested in research collaborations on in-vehicle network security ahead of a PhD in Canada after graduation in 2028.
