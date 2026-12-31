@@ -10,10 +10,14 @@ Je recherche un **stage PFA de 2 à 3 mois dès le 15 juin 2027** au Maroc, en F
 
 | Projet | Travail réalisé |
 | --- | --- |
-| [Détection d’anomalies CAN](https://github.com/gcglucky/simplified-can-ids-llm) | Analyse des intervalles entre trames en Python sur un flux simulé de 1 000 trames. |
+| **Analyse temporelle CAN** (dépôt privé) | Analyse des intervalles entre trames en Python sur un flux simulé de 1 000 trames. |
 | [Acquisition sur STM32](https://github.com/gcglucky/STM32-Diagnostic-System-Simulator) | Acquisition et enregistrement de données de capteurs sur un prototype automobile en C++. |
 | [Tableau de bord virtuel](https://github.com/gcglucky/ICSim-CAN-Controller) | Pilotage d’un tableau de bord simulé avec Python et SocketCAN. |
 | [Résilience d’un bus CAN virtuel](https://github.com/gcglucky/CAN-Bus-Replay-Attack) | Observation du comportement d’un tableau de bord lors d’essais de rejeu en simulation. |
+
+## Étude de cas · intervalles CAN
+
+Sur 1 000 trames simulées du même identifiant, le parseur Python a calculé 999 intervalles successifs. Le minimum est de **0,006 ms**, la moyenne de **2,214 ms** et le maximum de **11,703 ms**. Ces statistiques décrivent une seule capture. Elles ne mesurent pas le taux de détection d’un IDS.
 
 ## Expérience
 
